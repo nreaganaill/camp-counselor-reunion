@@ -1,0 +1,208 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Everything for the Camp Counselor Reunion in one place: handbook, directions, rides, the scrapbook and how to reach us. Spirit Camp, Dec 4–6, 2026.">
+<link rel="canonical" href="https://nreaganaill.github.io/camp-counselor-reunion/bulletin/">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFFAF4">
+<meta property="og:type" content="website"><meta property="og:url" content="https://nreaganaill.github.io/camp-counselor-reunion/bulletin/">
+<meta property="og:title" content="Camp Bulletin Board"><meta property="og:description" content="Everything for the Camp Counselor Reunion in one place: handbook, directions, rides, the scrapbook and how to reach us. Spirit Camp, Dec 4–6, 2026.">
+<meta property="og:image" content="https://nreaganaill.github.io/camp-counselor-reunion/bulletin/assets/og/og-bulletin-v1.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Camp Bulletin Board in rust lettering over a corkboard with pinned cards for the handbook, directions, ride share and social links.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icons/favicon.ico" sizes="48x48">
+<link rel="icon" href="../assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<title>Camp Bulletin Board</title>
+<style>
+@font-face{font-family:"Black Magic";src:url("assets/fonts/BlackMagicSlabSerif.woff2");font-weight:100 900;font-style:normal italic}
+@font-face{font-family:"Anonymous Pro";src:url("assets/fonts/AnonymousPro-Bold.woff2");font-weight:600 900}
+:root{color-scheme:light;--rust:#BC6A37;--indigo:#494E74;--marigold:#F2B739;--forest:#37524F;--magenta:#A06360;--night-blue:#5764A6;--walnut:#7C522E;--wa:#25D366;
+ --warm-white:#FFFAF4;--ink:#3B3D3C;--ink-soft:#5f615f;--board:#EFE6D6;--paper:#FCF6EE;
+ --f-body:"Helvetica Neue",Helvetica,Arial,sans-serif;--f-head:"Black Magic",Georgia,serif;--f-type:"Anonymous Pro","Courier New",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--board);color:var(--ink);font:16px/1.5 var(--f-body);background-image:radial-gradient(rgba(124,82,46,.13) 1.2px,transparent 1.8px);background-size:24px 24px}
+main{max-width:1120px;margin:0 auto;padding:28px 18px 40px}
+.kick{font:700 12px/1 var(--f-type);letter-spacing:.16em;text-transform:uppercase;color:var(--forest);margin:0 0 10px}
+.ttl{font:italic 800 42px/1 var(--f-head);color:var(--rust);margin:0}
+.ttl .hl{background:linear-gradient(transparent 58%,rgba(242,183,57,.55) 58%,rgba(242,183,57,.55) 90%,transparent 90%)}
+.sub{margin:10px 0 0;font-size:18px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.facts span{font:700 12px/1 var(--f-type);letter-spacing:.08em;text-transform:uppercase;background:var(--warm-white);border:1.5px dashed rgba(55,82,79,.45);border-radius:999px;padding:8px 12px;color:var(--forest)}
+/* the intake action: a real button (solid fill, raised edge, arrow, presses down) */
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:22px 0 0;background:var(--rust);color:#fff;text-decoration:none;
+ border-radius:14px;padding:18px 18px 18px 22px;box-shadow:0 5px 0 #8a4a22,0 8px 18px rgba(59,61,60,.25);transition:transform .08s,box-shadow .08s}
+.cta:hover{filter:brightness(1.05)}
+.steps{display:grid;gap:12px;margin-top:22px}
+.stepk{margin:0;font:700 12px/1 var(--f-type);letter-spacing:.14em;text-transform:uppercase;color:var(--walnut)}
+.steps .cta{margin:0;justify-content:flex-start}
+.cta .n{flex:none;width:40px;height:40px;border-radius:50%;background:#fff;color:var(--rust);display:grid;place-items:center;font:italic 800 22px/1 var(--f-head)}
+.cta b small{display:block;margin-top:5px;font:600 15px/1.3 var(--f-body);font-style:normal;opacity:.92}
+.cta .go{margin-left:auto}
+.cta.two{background:var(--warm-white);color:var(--ink);border:2px solid var(--rust);box-shadow:0 5px 0 rgba(124,82,46,.35)}
+.cta.two .n{background:var(--rust);color:#fff}
+.cta:active{transform:translateY(4px);box-shadow:0 1px 0 #8a4a22,0 3px 8px rgba(59,61,60,.25)}
+.cta b{font:italic 800 23px/1.15 var(--f-head)}
+.cta .go{flex:none;width:46px;height:46px;border-radius:50%;background:var(--marigold);color:var(--ink);display:grid;place-items:center;font:700 24px/1 var(--f-body)}
+.sec{font:700 12px/1 var(--f-type);letter-spacing:.16em;text-transform:uppercase;color:var(--walnut);margin:30px 0 10px}
+.phase{position:sticky;top:0;z-index:5;display:flex;gap:6px;padding:8px;margin:-28px -18px 22px;background:rgba(239,230,214,.94);backdrop-filter:blur(6px);border-bottom:1px solid rgba(124,82,46,.2)}
+.phase button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border:2px solid var(--pc);border-radius:12px;background:var(--warm-white);color:var(--pc);font:700 14px/1 var(--f-type);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.phase button[aria-pressed=true]{background:var(--pc);color:#fff;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+.phase button .em{display:grid}.phase button[data-k=before]{--pc:#A0552A}.phase button[data-k=after]{--pc:var(--forest)}
+body[data-phase=before] [data-p=a],body[data-phase=after] [data-p=b]{display:none!important}
+.sticky{display:inline-block;margin-top:14px;padding:12px 16px 14px;background:#FFF3A8;color:var(--ink);transform:rotate(-2deg);box-shadow:2px 5px 10px rgba(59,61,60,.22);font:700 13px/1.3 var(--f-type);letter-spacing:.06em;text-transform:uppercase;position:relative}
+.sticky::before{content:"";position:absolute;top:-9px;left:50%;width:64px;height:18px;transform:translateX(-50%) rotate(3deg);background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.06)}
+.sticky b{display:block;font:italic 800 18px/1.2 var(--f-head);text-transform:none;letter-spacing:0;color:var(--rust);margin-bottom:2px}
+.sticky.after{background:#D7F0E0;transform:rotate(1.5deg)}
+.sticky.pizza{background:#D6E8F7;transform:rotate(2deg);margin-left:14px;max-width:15em;vertical-align:top}
+@media (min-width:900px){.phase{margin:-48px -56px 30px;padding:10px 56px}.phase button{flex:0 0 220px}}
+.tiles{display:grid;gap:12px}
+.tile{position:relative;display:flex;gap:14px;align-items:center;background:var(--warm-white);border-radius:4px;padding:26px 14px 14px 12px;text-decoration:none;color:var(--ink);box-shadow:0 1px 1px rgba(59,61,60,.12),0 6px 14px -6px rgba(59,61,60,.35);transform:rotate(var(--tilt,0deg))}
+.tile::before{content:"";position:absolute;top:7px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.75) 0 2.5px,transparent 3px),var(--pin,var(--c));box-shadow:0 2px 3px rgba(0,0,0,.35);z-index:2}
+.tiles .tile:nth-child(3n+1){--tilt:-.6deg}.tiles .tile:nth-child(3n+2){--tilt:.5deg}.ways .tile:nth-child(2){--tilt:.4deg}
+.th{width:72px;height:56px;flex:none;border-radius:8px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,#fff);color:var(--c);overflow:hidden}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th.pol{width:116px;height:86px;background:#fff;padding:3px;border-radius:5px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+.th svg.big{width:44px;height:44px}
+.th.pol img{border-radius:2px}
+.th svg{width:32px;height:32px}
+.th svg.outfit{width:52px;height:52px}.outfit .dd{fill:none;stroke:#494E74;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}.outfit .dd-m{fill:#F2B739}.outfit .dd-b{fill:#FFF3A8}
+.th .emo{font-size:34px;line-height:1}
+.ln{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tile b{display:block;font:italic 800 20px/1.1 var(--f-head)}
+.tile .s{display:block;font-size:14px;color:var(--ink-soft);margin-top:2px;line-height:1.3}
+.tag{position:absolute;top:-8px;right:10px;font:700 10px/1 var(--f-type);font-style:normal;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border-radius:6px;background:var(--forest);color:#fff}
+div.tile{cursor:default}
+.phase button:focus-visible,a:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.arrow{margin-left:auto;font:700 20px/1 var(--f-type);color:var(--c)}
+.reach{margin-top:28px;background:var(--paper);border:1px solid rgba(73,78,116,.18);border-radius:14px;padding:16px 16px 18px}
+.reach h2{margin:0 0 12px;font:italic 800 24px/1.1 var(--f-head);color:var(--indigo)}
+.ways{display:grid;gap:10px}
+/* 320px fix: tiles may shrink and long text wraps instead of overflowing */
+.tile{min-width:0;box-sizing:border-box}.tile>span:not(.th):not(.arrow){min-width:0;flex:1}.tile .s{overflow-wrap:anywhere}
+.ways .s{font-size:13px;letter-spacing:-.01em}
+/* handle patch: darker rust so the white handle text clears 4.5:1 */
+.soc .handle{background:#9A5228}
+.foot{margin-top:22px;font:700 11px/1.4 var(--f-type);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.soc{margin-top:28px;background:var(--warm-white);border-radius:18px;padding:22px 16px 24px;text-align:center;box-shadow:2px 3px 0 rgba(59,61,60,.12);border:1px solid rgba(124,82,46,.18);overflow:hidden}
+.soc h2{margin:0 0 6px;font:italic 800 30px/1.1 var(--f-head);color:var(--forest)}
+.soc p{margin:0 auto 4px;font-size:15px;max-width:34ch}
+.snaps{position:relative;display:flex;justify-content:center;align-items:center;margin:18px auto 8px;padding:6px 0 4px;max-width:520px}
+.snap{position:relative;flex:0 1 32%;margin:0 -2.5%;background:#fff;padding:6px 6px 18px;box-shadow:0 6px 14px rgba(59,61,60,.28)}
+.snap img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:var(--board)}
+.snap:before{content:"";position:absolute;top:-9px;left:50%;width:44%;height:16px;margin-left:-22%;background:rgba(242,183,57,.55);transform:rotate(-3deg);box-shadow:0 1px 2px rgba(59,61,60,.15)}
+.snap:nth-child(1){transform:rotate(-5deg);z-index:1}.snap:nth-child(2){transform:rotate(3deg);z-index:2}.snap:nth-child(3){transform:rotate(-2deg);z-index:1}
+.cam{position:absolute;right:-6px;bottom:-14px;width:54px;height:44px;z-index:3;transform:rotate(8deg);filter:drop-shadow(0 2px 2px rgba(59,61,60,.3))}
+.handle{position:relative;display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:16px clamp(16px,5vw,26px);min-height:56px;max-width:100%;box-sizing:border-box;border-radius:999px;text-decoration:none;color:var(--warm-white);font:700 clamp(16px,5.4vw,22px)/1 var(--f-type);letter-spacing:.02em;background:var(--rust);box-shadow:0 5px 0 #8a4a22;transform:rotate(-2deg);transition:transform .15s,box-shadow .15s}
+.handle:before{content:"";position:absolute;inset:5px;border:2px dashed var(--marigold);border-radius:999px;pointer-events:none}
+.handle svg{width:26px;height:26px;fill:var(--warm-white);flex:none}
+.handle:hover{transform:rotate(-2deg) translateY(-2px);box-shadow:0 7px 0 #8a4a22}
+.handle:active{transform:rotate(-2deg) translateY(3px);box-shadow:0 2px 0 #8a4a22}
+.sbtns{margin-top:22px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+.sb{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font:700 12px/1 var(--f-type);letter-spacing:.12em;text-transform:uppercase;min-width:64px;min-height:44px}
+.sb .patch{position:relative;display:grid;place-items:center;width:68px;height:68px;border-radius:50%;background:var(--pc);box-shadow:0 4px 0 rgba(59,61,60,.28);transition:transform .15s,box-shadow .15s}
+.sb .patch:before{content:"";position:absolute;inset:5px;border:2px dashed rgba(255,250,244,.75);border-radius:50%}
+.sb .patch svg{width:30px;height:30px;fill:var(--warm-white);position:relative}
+.sb:hover .patch{transform:translateY(-3px);box-shadow:0 7px 0 rgba(59,61,60,.25)}
+.sb:active .patch{transform:translateY(2px);box-shadow:0 1px 0 rgba(59,61,60,.28)}
+@media(min-width:700px){.snap{padding:9px 9px 26px}.snaps{max-width:620px}.cam{width:72px;height:58px;right:-18px}.soc h2{font-size:38px}}
+@media (prefers-reduced-motion:reduce){.handle,.sb .patch{transition:none!important}}
+.rev{margin-top:28px;background:linear-gradient(160deg,#FFF6DA,#FCE6D3);border:2px solid var(--marigold);border-radius:18px;padding:22px 18px;text-align:center;box-shadow:3px 4px 0 rgba(188,106,55,.25)}
+.stars{font-size:30px;letter-spacing:4px;color:var(--marigold);text-shadow:0 1px 0 #b9851a}
+.rev h2{margin:6px 0 6px;font:italic 800 28px/1.1 var(--f-head);color:var(--rust)}
+.rev p{margin:0 auto 16px;max-width:46ch;font-size:16px}
+.rbtns{display:grid;gap:10px}
+.rb{display:flex;align-items:center;gap:12px;background:#fff;border-radius:12px;padding:10px 14px;text-decoration:none;color:var(--ink);font:italic 800 18px/1.1 var(--f-head);box-shadow:0 3px 0 rgba(59,61,60,.15)}
+.rb svg{width:36px;height:36px;flex:none}.rb .arrow{color:var(--rust)}
+@media (min-width:900px){.rbtns{grid-template-columns:repeat(3,1fr);max-width:820px;margin:0 auto}.rev{padding:30px}}
+@media (min-width:900px){
+ main{padding:48px 56px 56px}
+ .top{display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:end}
+ .ttl{font-size:62px}.cta{margin:0}
+ .tiles{grid-template-columns:repeat(3,1fr)}
+ .ways{grid-template-columns:1fr 1fr}
+}
+
+/* iPhone notch / home bar: keep content inside the safe area (viewport-fit=cover) */
+@media (max-width:899px){
+main{padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right));padding-bottom:max(40px,calc(env(safe-area-inset-bottom) + 24px))}
+.phase{padding-top:max(8px,env(safe-area-inset-top));padding-left:max(8px,env(safe-area-inset-left));padding-right:max(8px,env(safe-area-inset-right))}
+}
+.w-help{display:flex;justify-content:center;margin:32px auto 22px;padding:0 20px;text-align:center}.w-help a{display:flex;flex-direction:column;align-items:center;gap:6px;max-width:560px;color:var(--ink-soft,#5f615f);font:500 12.5px/1.4 var(--f-body,Helvetica,Arial,sans-serif);text-decoration:none}.w-help .bot{width:36px;height:36px;flex:none}.w-help span{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center}.w-help b{font-weight:600}.w-help u{text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}.w-help small{font-size:11.5px;opacity:.85}</style></head><body>
+<main id="app"></main>
+<script src="links.js?v=20261207r"></script>
+<script>window.addEventListener("pageshow",function(e){if(e.persisted)location.reload();});</script>
+<script>
+/* Every URL lives in links.js (window.BOARD_LINKS); an entry with on:false does not render. */
+const LK={};(window.BOARD_LINKS||[]).forEach(e=>{LK[e.id]=e});
+const lk=id=>LK[id]&&LK[id].on?LK[id]:null;
+/* colourful emblems in Spirit Camp colours: filled shapes on a light tint, like the 🚘 */
+const PIN='<svg class="big" viewBox="0 0 40 40"><ellipse cx="20" cy="35" rx="9" ry="2.6" fill="#37524F" opacity=".25"/><path d="M20 35S8 23.5 8 15a12 12 0 0 1 24 0c0 8.5-12 20-12 20z" fill="#BC6A37"/><circle cx="20" cy="15" r="5.5" fill="#F2B739"/><path d="M14 9.5a8 8 0 0 1 5-3" stroke="#FFFAF4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".7"/></svg>';
+const CHECK='<svg class="big" viewBox="0 0 40 40"><rect x="7" y="4" width="26" height="33" rx="3" fill="#FFFAF4" stroke="#494E74" stroke-width="2"/><rect x="14" y="1.5" width="12" height="6" rx="2" fill="#BC6A37"/>'
+ +[0,1,2].map(i=>{const y=13+i*8;return `<rect x="11" y="${y}" width="5.5" height="5.5" rx="1.2" fill="${i<2?'#37524F':'#fff'}" stroke="#37524F" stroke-width="1.3"/>${i<2?`<path d="M12.2 ${y+2.8}l1.4 1.4 2.4-2.8" stroke="#F2B739" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:''}<rect x="19" y="${y+1.6}" width="${i==1?8:10}" height="2.4" rx="1.2" fill="${['#A06360','#5764A6','#BC6A37'][i]}" opacity=".75"/>`}).join('')+'</svg>';
+const MAIL='<svg class="big" viewBox="0 0 40 40"><rect x="5" y="10" width="30" height="21" rx="3" fill="#37524F"/><path d="M5.5 11.5L20 23l14.5-11.5" fill="#F2B739" stroke="#FFFAF4" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+const WA='<svg class="big" viewBox="0 0 32 32" aria-label="WhatsApp"><path fill="#25D366" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3z"/><path fill="#fff" d="M23.2 19.3c-.4-.2-2.3-1.1-2.6-1.2-.4-.1-.6-.2-.9.2l-1.2 1.5c-.2.2-.4.3-.8.1a10.6 10.6 0 0 1-5.3-4.6c-.4-.7.4-.6 1.1-2 .1-.2.1-.5 0-.7l-1.2-2.8c-.3-.7-.6-.6-.9-.6h-.7c-.3 0-.7.1-1 .5-.4.4-1.4 1.3-1.4 3.2s1.4 3.7 1.6 4c.2.2 2.7 4.2 6.6 5.8 2.5 1 3.4 1.1 4.7.9.8-.1 2.3-.9 2.6-1.9.3-.9.3-1.7.2-1.9-.1-.2-.4-.3-.8-.5z"/></svg>';
+const ALBUM='<svg class="big" viewBox="0 0 44 40"><rect x="6" y="6" width="24" height="20" rx="2" fill="#fff" stroke="#7C522E" stroke-width="1.4" transform="rotate(-8 18 16)"/><rect x="10" y="9" width="24" height="20" rx="2" fill="#fff" stroke="#7C522E" stroke-width="1.4"/><rect x="12.5" y="11.5" width="19" height="12" fill="#5764A6"/><circle cx="27" cy="15" r="2.2" fill="#F2B739"/><path d="M12.5 23.5l5-5 4 4 3-3 7 4z" fill="#37524F"/><g transform="translate(24 24)"><path d="M5 0h6l5 9h-6z" fill="#FFBA00"/><path d="M5 0L0 9l3 5 5-9z" fill="#0F9D58"/><path d="M3 14l3-5h10l-3 5z" fill="#4285F4"/></g></svg>';
+const GOOG='<svg viewBox="0 0 48 48"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8a10 10 0 0 1-4.4 6.6v5.5h7.1C42.6 36.8 45 31.2 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.3-9H4.4v5.7A22 22 0 0 0 24 46z"/><path fill="#FBBC05" d="M11.7 28.2a13 13 0 0 1 0-8.4v-5.7H4.4a22 22 0 0 0 0 19.8z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3A22 22 0 0 0 4.4 14.1l7.3 5.7c1.8-5.2 6.6-9 12.3-9z"/></svg>';
+const TRIP='<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#34E0A1"/><circle cx="15.5" cy="26" r="7" fill="#fff" stroke="#000" stroke-width="2.4"/><circle cx="32.5" cy="26" r="7" fill="#fff" stroke="#000" stroke-width="2.4"/><circle cx="15.5" cy="26" r="3" fill="#000"/><circle cx="32.5" cy="26" r="3" fill="#000"/><path d="M9 17.5c4-3.2 9.4-4.6 15-4.6s11 1.4 15 4.6" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/><path d="M21 31l3 4 3-4" fill="#000"/></svg>';
+const YELP='<svg viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#D32323"/><g fill="#fff"><path d="M21.5 8.5c-1.4-.3-6.3 1.2-7.3 2.2-.4.5-.5 1-.3 1.5l6.2 10.7c.9 1.6 2.9 1.1 2.9-.8V10.2c0-.9-.6-1.5-1.5-1.7z"/><path d="M20.3 27.3l-9.6 3c-.8.3-1.2 1-1 1.8.3 1.5 2 4.3 3.1 5.1.6.4 1.2.4 1.7 0l7.3-7.5c1.2-1.3 0-3-1.5-2.4z"/><path d="M24.6 30.6l.1 10.6c0 .8.6 1.4 1.5 1.4 1.5-.1 4.6-1.3 5.5-2.3.4-.5.4-1 .1-1.6L26.7 29c-.8-1.5-2.1-.8-2.1 1.6z"/><path d="M27.7 25.2l9.9 2.4c.8.2 1.6-.2 1.8-1 .3-1.5-.1-4.6-.9-5.8-.4-.5-1-.7-1.5-.5l-9.6 3.4c-1.6.6-1.4 1.1.3 1.5z"/><path d="M27.5 21.4l7.1-7.8c.6-.6.5-1.5 0-2.1-1.1-1-4.1-2.4-5.6-2.5-.6 0-1.1.4-1.3 1l-2.4 10.3c-.4 1.7 1.2 2.3 2.2 1.1z"/></g></svg>';
+const IG='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>';
+const FB='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>';
+const LI='<svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#0A66C2"/><path fill="#fff" d="M12 19h5.4v17H12zM14.7 10.6a3.1 3.1 0 1 1 0 6.3 3.1 3.1 0 0 1 0-6.3zM20.8 19h5.2v2.3h.1c.7-1.4 2.5-2.8 5.1-2.8 5.5 0 6.5 3.6 6.5 8.3V36h-5.4v-8.3c0-2 0-4.5-2.8-4.5s-3.2 2.1-3.2 4.4V36h-5.4z"/></svg>';
+const TT='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>';
+const SOC=[{id:'instagram',l:'Instagram',i:IG,c:'var(--rust)'},{id:'facebook',l:'Facebook',i:FB,c:'var(--night-blue)'},{id:'tiktok',l:'TikTok',i:TT,c:'var(--forest)'}];
+const REV=[{id:'review_google',l:'Review on Google',i:GOOG},{id:'review_tripadvisor',l:'Review on Tripadvisor',i:TRIP},{id:'review_yelp',l:'Review on Yelp',i:YELP}];
+const CARDS=[
+ {p:'b',c:'var(--magenta)',th:'<span class="th" style="background:#F5C2D2"><svg class="big" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="8" y="5" width="22" height="30" rx="2" fill="#FFFAF4" stroke="#7C522E" stroke-width="1.6"/><rect x="14" y="3" width="10" height="5" rx="1.5" fill="#F2B739" stroke="#7C522E" stroke-width="1.4"/><path d="M12 14h14M12 18.5h14M12 23h9" stroke="#7C522E" stroke-width="1.5" stroke-linecap="round"/><path d="M12 29.5q2-2.5 3.5 0t3.5-1" fill="none" stroke="#5764A6" stroke-width="1.6" stroke-linecap="round"/><g transform="rotate(40 30 26)"><rect x="27" y="12" width="6" height="20" rx="1.5" fill="#BC6A37"/><path d="M27 32l3 5 3-5z" fill="#F2B739"/><rect x="27" y="12" width="6" height="3" fill="#A06360"/></g></svg></span>',t:'Sign Your Waiver',s:'Before You Arrive!',id:'waiver',bg:'#FBDDE6',tag:'New',pin:'var(--marigold)'},
+ {p:'b',c:'var(--night-blue)',th:'<span class="th" style="background:#2F3A6B"><svg class="big" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="3" y="5" width="34" height="23" fill="#FFFAF4"/><rect x="5" y="7" width="30" height="19" fill="#5764A6"/><circle cx="9" cy="10.5" r=".9" fill="#FFFAF4"/><circle cx="31" cy="12" r=".9" fill="#FFFAF4"/><circle cx="12" cy="22" r=".7" fill="#FFFAF4"/><rect x="8" y="13" width="6" height="4" fill="#A06360"/><rect x="26" y="17" width="6" height="4" fill="#37524F"/><path d="M20 23V12M15 16.5l5-5 5 5" fill="none" stroke="#F2B739" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 28v4M13 37l7-5 7 5" fill="none" stroke="#F2B739" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 2.5l.9 1.9 1.9.9-1.9.9-.9 1.9-.9-1.9-1.9-.9 1.9-.9z" fill="#F2B739"/></svg></span>',tag:'New',t:'Presentations',s:'See yours or upload new',id:'presentations',bg:'#FCE7A8',pin:'var(--night-blue)'},
+ {p:'b',c:'var(--rust)',th:'<span class="th pol"><img src="assets/img/thumbs/handbook-440.jpg?v=20261128qa" alt="Handbook cover" width="440" height="231"></span>',t:'The Handbook',s:'The original invite and what to expect',id:'handbook'},
+ {p:'b',c:'var(--indigo)',th:`<span class="th" style="background:#F2EAB7">${CHECK}</span>`,t:'Preparing for Camp',s:'What to bring, directions, camp details',id:'preparing'},
+ {p:'b',c:'var(--night-blue)',th:`<span class="th" style="background:#FBE3CF">${PIN}</span>`,t:'Getting to camp',s:'Google Maps directions',id:'directions'},
+ {p:'b',c:'var(--magenta)',th:'<span class="th"><span class="emo">🚘</span></span>',t:'Ride Share Board',s:'Offer a seat or find one',id:'rideshare'},
+ {p:'ba',c:'var(--walnut)',th:'<span class="th pol"><img src="assets/img/thumbs/scrapbook-440.jpg?v=20261128qa" alt="Scrapbook preview" width="440" height="318"></span>',t:'The Scrapbook',s:"Contact info and passion projects",id:'scrapbook'},
+ {p:'b',c:'var(--indigo)',th:'<span class="th" style="background:#FCE9C4"><svg class="big" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><defs><clipPath id="shc"><path d="M14.5 13 L8 16.5 L10.5 22 L13 20.8 V34 H27 V20.8 L29.5 22 L32 16.5 L25.5 13 Q20 16.5 14.5 13 Z"/></clipPath></defs><path d="M20 9.6 V7.6 A2.4 2.4 0 1 0 17.6 5.2" fill="none" stroke="#7C522E" stroke-width="1.6" stroke-linecap="round"/><path d="M20 9.6 L9.5 14.6 H30.5 Z" fill="none" stroke="#7C522E" stroke-width="1.6" stroke-linejoin="round"/><g clip-path="url(#shc)"><rect x="6" y="10" width="28" height="26" fill="#BC6A37"/><rect x="6" y="24" width="28" height="2.6" fill="#F2B739"/><rect x="6" y="29" width="28" height="2.6" fill="#F2B739"/><path d="M15.5 13.2 Q20 16 24.5 13.2 L20 19.5 Z" fill="#A06360"/></g><path d="M14.5 13 L8 16.5 L10.5 22 L13 20.8 V34 H27 V20.8 L29.5 22 L32 16.5 L25.5 13 Q20 16.5 14.5 13 Z" fill="none" stroke="#3B3D3C" stroke-width="1.5" stroke-linejoin="round"/><path d="M33.5 5.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8zM6.5 6l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z" fill="#F2B739"/></svg></span>',t:'Planning your counselor outfit',s:'Ideas for your weekend fit',id:'outfit'},
+ {p:'a',c:'var(--rust)',th:'<span class="th" style="background:#FBE3CF"><svg class="big" viewBox="0 0 40 40"><rect x="9" y="6" width="22" height="28" rx="2" fill="#FFFAF4" stroke="#7C522E" stroke-width="1.6"/><rect x="12" y="9" width="16" height="11" fill="#5764A6"/><circle cx="24" cy="12.5" r="2" fill="#F2B739"/><path d="M14 25h12M14 29h8" stroke="#7C522E" stroke-width="1.5" stroke-linecap="round"/><g transform="rotate(40 30 28)"><rect x="27" y="14" width="6" height="20" rx="1.5" fill="#BC6A37"/><path d="M27 34l3 5 3-5z" fill="#F2B739"/><rect x="27" y="14" width="6" height="3" fill="#A06360"/></g></svg></span>',t:'Edit your scrapbook page',s:'Change your photo, words or links',id:'scrapbook_edit'},
+ {p:'a',c:'#4285F4',th:`<span class="th" style="background:#E6EEFC">${ALBUM}</span>`,t:'Camp photo album',s:'Google Drive · add your photos from camp',id:'photo_album'},
+];
+const WAYS=[
+ {c:'var(--wa)',th:`<span class="th">${WA}</span>`,t:'WhatsApp group',s:'Join the group chat',id:'whatsapp'},
+ {c:'var(--indigo)',th:`<span class="th" style="background:#F2EAB7">${MAIL}</span>`,t:'Email the camp',s:'spiritcampevents@gmail.com',id:'email'},
+];
+const tile=x=>{const e=lk(x.id);if(!e)return'';
+ const soon=e.status==='soon'||!e.url,inner=`${soon?'<em class="tag">coming soon</em>':x.tag?`<em class="tag" style="background:var(--magenta);top:12px">${x.tag}</em>`:''}
+ ${x.th}<span><b>${x.t}</b><span class="s">${x.s}</span></span>${soon?'':'<span class="arrow" aria-hidden="true">›</span>'}`;
+ const at=`data-p="${x.p||'ba'}" class="tile" style="--c:${x.c}${x.bg?';background:'+x.bg:''}${x.pin?';--pin:'+x.pin:''}"`;
+ return soon?`<div ${at}>${inner}</div>`:`<a ${at} href="${e.url}"${e.url.startsWith('mailto')?'':' target="_blank" rel="noopener"'}>${inner}</a>`};
+const link=(id,cls,body)=>{const e=lk(id);return e&&e.url?`<a class="${cls}" href="${e.url}" target="_blank" rel="noopener">${body}</a>`:''};
+const cards=CARDS.map(tile),ways=WAYS.map(tile).join('');
+const any=ph=>CARDS.some((x,k)=>cards[k]&&(x.p||'ba').includes(ph));
+const reach=ph=>ways?`<section class="reach" data-p="${ph}"><h2>Ways to reach us</h2><div class="ways">${ways}</div></section>`:'';
+const lab=(id,cls,al,body)=>{const e=lk(id);return e&&e.url?`<a class="${cls}" href="${e.url}" target="_blank" rel="noopener" aria-label="${al}">${body}</a>`:''};
+const socB=SOC.map(x=>lab(x.id,'sb','Spirit Camp on '+x.l,`<span class="patch" style="--pc:${x.c}">${x.i}</span>${x.l}`)).join(''),revB=REV.map(r=>link(r.id,'rb',`${r.i}<span>${r.l}</span><span class="arrow" style="margin-left:auto">›</span>`)).join('');
+const igH=lab('instagram','handle','Spirit Camp on Instagram: @spiritcamp_',IG+'@spiritcamp_');
+const revSec=(ph,head,txt)=>revB?`<section class="rev" data-p="${ph}"><div class="stars" aria-label="five stars">★★★★★</div><h2>${head}</h2>
+ <p>${txt}</p>
+ <div class="rbtns">${revB}</div></section>`:'';
+document.getElementById('app').innerHTML=`
+ <nav class="phase" aria-label="Before or after camp"><button type="button" data-k="before" aria-pressed="false"><span class="em"><svg viewBox="0 0 28 24" width="26" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21L14 3l12 18zM14 3v18M10 21l4-6 4 6"/></svg></span>Before camp</button><button type="button" data-k="after" aria-pressed="false"><span class="em"><svg viewBox="0 0 28 24" width="26" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 3-6 1 2 2 3 3 3 0-3-1-5 0-8z"/><path d="M4 22l20-3M4 19l20 3"/></svg></span>After camp</button></nav>
+ <div class="top"><div><p class="kick">Spirit Camp · Dec 4–6, 2026</p>
+  <h1 class="ttl">Camp <span class="hl">Bulletin Board</span></h1>
+  <p class="sub">Everything for camp, in one place.</p>
+  <div class="sticky" data-p="b"><b>Getting ready</b>Arrive by 5 PM Fri<br>Ends 1 PM Sun</div><div class="sticky pizza" data-p="b"><b>1pm Pizza Party In Mendo</b>For those that desire to stay longer Sunday</div>
+  <div class="sticky after" data-p="a"><b>After camp</b>Leave a review<br>Stay connected</div></div>
+ <div class="steps" data-p="b">${link('intake','cta','<b>Didn’t do your intake form yet? Do it first</b><span class="go" aria-hidden="true">→</span>')}${link('scrapbook_edit','cta two','<span class="n" aria-hidden="true">2</span><b>Then edit your scrapbook page<small>Change your photo, words or links</small></b><span class="go" aria-hidden="true">→</span>')}</div></div>
+ ${any('b')?'<p class="sec" data-p="b">Read, plan, get there</p>':''}${any('a')?'<p class="sec" data-p="a">Relive it and share it</p>':''}${cards.join('')?`<div class="tiles">${cards.join('')}</div>`:''}
+ ${reach('b')}
+ ${revSec('a','After camp, would you leave us a review?','It means so much to us. A five-star review on any (or all!) of these helps more people find Spirit Camp.')}
+ ${socB?`<section class="soc" aria-labelledby="soc-h"><h2 id="soc-h">Snap it. Tag it.</h2><p>Post your camp moments and tag us so we can share them.</p><div class="snaps"><figure class="snap"><img src="assets/img/thumbs/ch2-friends-440.jpg?v=20261128qa" alt="Three friends making heart hands under the redwoods" width="900" height="675" loading="lazy"></figure><figure class="snap"><img src="assets/img/thumbs/mem-costume-crew-440.jpg?v=20261128qa" alt="Six friends in costumes pulling goofy faces at camp" width="480" height="360" loading="lazy"></figure><figure class="snap"><img src="assets/img/thumbs/ch1-group-2025-440.jpg?v=20261128qa" alt="A big goofy group photo in the meadow" width="900" height="675" loading="lazy"></figure><svg class="cam" viewBox="0 0 54 44" aria-hidden="true"><path d="M17 8l3-5h14l3 5" fill="#3B3D3C" stroke="#3B3D3C" stroke-width="2" stroke-linejoin="round"/><rect x="3" y="8" width="48" height="32" rx="6" fill="#F2B739" stroke="#3B3D3C" stroke-width="2.5"/><circle cx="27" cy="24" r="11" fill="#FFFAF4" stroke="#3B3D3C" stroke-width="2.5"/><circle cx="27" cy="24" r="6.5" fill="#BC6A37" stroke="#3B3D3C" stroke-width="2"/><circle cx="24.5" cy="21.5" r="1.8" fill="#FFFAF4"/><rect x="40" y="12" width="7" height="5" rx="1.5" fill="#FFFAF4" stroke="#3B3D3C" stroke-width="1.5"/></svg></div>${igH}<div class="sbtns">${socB}</div></section>`:''}
+
+ ${reach('a')}
+ ${revSec('b','Already been to camp? Give us some love with a review.','A five-star review on any (or all!) of these helps more people find Spirit Camp.')}
+ <p class="w-help"><a href="mailto:nathaniel@ailearninglabs.io?subject=Camp%20page%20tech%20issue&body=Describe%20the%20issue.%20Screenshots%20welcome."><svg class="bot" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><line x1="16" y1="3.5" x2="16" y2="8" stroke="#3B3D3C" stroke-width="1.6" stroke-linecap="round"/><circle cx="16" cy="3.4" r="2" fill="#F2B739" stroke="#3B3D3C" stroke-width="1.2"/><rect x="3" y="13" width="3" height="7" rx="1.5" fill="#BC6A37" stroke="#3B3D3C" stroke-width="1.2"/><rect x="26" y="13" width="3" height="7" rx="1.5" fill="#BC6A37" stroke="#3B3D3C" stroke-width="1.2"/><rect x="5.5" y="8" width="21" height="17" rx="6" fill="#5764A6" stroke="#3B3D3C" stroke-width="1.5"/><rect x="9" y="11.5" width="14" height="9" rx="4" fill="#FFFAF4"/><circle cx="13" cy="15.6" r="1.7" fill="#3B3D3C"/><circle cx="19" cy="15.6" r="1.7" fill="#3B3D3C"/><path d="M13.6 18.6q2.4 1.6 4.8 0" fill="none" stroke="#BC6A37" stroke-width="1.3" stroke-linecap="round"/><circle cx="10.6" cy="18.4" r="1" fill="#EC9DB6"/><circle cx="21.4" cy="18.4" r="1" fill="#EC9DB6"/><rect x="11" y="25" width="10" height="4" rx="1.5" fill="#37524F" stroke="#3B3D3C" stroke-width="1.2"/></svg><span><b>Tech trouble? Email <u>nathaniel@ailearninglabs.io</u> and his AI assistant will fix it.</b><small>Describe the issue. Screenshots welcome.</small></span></a></p>
+ <p class="foot">Camp Counselor Reunion · Spirit Camp, Little River, CA</p>`;
+function setPhase(k){document.body.dataset.phase=k;document.querySelectorAll('.phase button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
+document.querySelectorAll('.phase button').forEach(b=>b.addEventListener('click',()=>{setPhase(b.dataset.k);scrollTo(0,0)}));
+/* default phase: "before" until Dec 7, 2026 (local date; camp ends 1 PM Dec 6, so Sunday stays "before"), then "after"; ?phase=before|after overrides */
+const q=new URLSearchParams(location.search).get('phase');
+setPhase(q==='before'||q==='after'?q:(new Date()>=new Date(2026,11,7)?'after':'before'));
+</script></body></html>

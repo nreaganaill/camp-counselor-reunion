@@ -1,0 +1,140 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFFAF4">
+<meta name="description" content="Your AI starter deck for the Catalyst and Community Commons talks at Spirit Camp: look, download, change, upload.">
+<link rel="icon" href="../assets/icons/favicon.ico" sizes="48x48">
+<link rel="icon" href="../assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<title>Camp Counselor Presentations</title>
+<style>
+@font-face{font-family:"Black Magic";src:url("assets/fonts/BlackMagicSlabSerif.woff2");font-weight:100 900;font-style:normal italic}
+@font-face{font-family:"Anonymous Pro";src:url("assets/fonts/AnonymousPro-Bold.woff2");font-weight:600 900}
+:root{color-scheme:light;--rust:#BC6A37;--indigo:#494E74;--marigold:#F2B739;--forest:#37524F;--magenta:#A06360;--walnut:#7C522E;
+ --warm-white:#FFFAF4;--ink:#3B3D3C;--ink-soft:#5f615f;--board:#EFE6D6;--paper:#FCF6EE;--bezel:#2B2D2C;
+ --f-body:"Helvetica Neue",Helvetica,Arial,sans-serif;--f-head:"Black Magic",Georgia,serif;--f-type:"Anonymous Pro","Courier New",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--board);color:var(--ink);font:16px/1.5 var(--f-body);background-image:radial-gradient(rgba(124,82,46,.13) 1.2px,transparent 1.8px);background-size:24px 24px}
+main{max-width:760px;margin:0 auto;padding:20px max(16px,env(safe-area-inset-right)) max(48px,calc(env(safe-area-inset-bottom) + 28px)) max(16px,env(safe-area-inset-left));display:grid;gap:26px}
+.back{font:700 12px/1 var(--f-type);letter-spacing:.12em;text-transform:uppercase;color:var(--forest);text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.kick{font:700 12px/1 var(--f-type);letter-spacing:.16em;text-transform:uppercase;color:var(--forest);margin:0 0 8px}
+h1{font:italic 800 clamp(32px,8vw,48px)/1.05 var(--f-head);color:var(--rust);margin:0;text-wrap:balance}
+.lede{margin:10px 0 0;font-size:18px;line-height:1.45;max-width:34em}
+/* the camp TV */
+.tv{margin:0;display:grid;justify-items:center}
+.tv .scr{display:block;width:100%;background:var(--bezel);padding:7px;border-radius:10px;box-shadow:0 10px 22px -10px rgba(59,61,60,.55)}
+.tv img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:3px}
+.tv .neck{width:14%;height:12px;background:var(--bezel)}
+.tv .foot{width:34%;height:7px;background:var(--bezel);border-radius:3px}
+
+/* sticky notes (same as the Bulletin's) */
+.sticky{position:relative;margin:0;padding:16px 18px 16px;background:#FFF3A8;color:var(--ink);box-shadow:2px 5px 10px rgba(59,61,60,.22);font-size:16px;line-height:1.45;max-width:24em}
+.sticky::before{content:"";position:absolute;top:-9px;left:50%;width:64px;height:18px;transform:translateX(-50%) rotate(3deg);background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.06)}
+.sticky b{display:block;font:italic 800 20px/1.2 var(--f-head);color:var(--rust);margin-bottom:4px}
+.s1{transform:rotate(-1.5deg);margin:-30px 0 0 auto;width:min(92%,330px)}
+.s2{background:#D6E8F7;transform:rotate(1.5deg);justify-self:end;margin-top:-6px}
+/* numbered steps: printed callouts */
+.steps{display:grid;gap:14px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;margin:0}
+.num{width:44px;height:44px;border-radius:50%;background:var(--marigold);display:grid;place-items:center;font:italic 800 24px/1 var(--f-head);color:var(--ink);box-shadow:0 3px 0 #bd8a34}
+.step h2{margin:2px 0 2px;font:italic 800 24px/1.15 var(--f-head);color:var(--indigo)}
+.step p{margin:0;color:var(--ink-soft);font-size:15px;line-height:1.45}
+/* deck groups */
+.grp{display:grid;gap:12px}
+.gh h3{margin:0;font:italic 800 26px/1.1 var(--f-head);color:var(--forest)}
+.gh p{margin:2px 0 0;font-size:15px;color:var(--ink-soft)}
+.decks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;margin:0;padding:0;list-style:none}
+.deck{background:var(--warm-white);border-radius:4px;padding:6px 6px 8px;display:grid;gap:8px;box-shadow:0 1px 1px rgba(59,61,60,.12),0 6px 14px -6px rgba(59,61,60,.35)}
+.who{margin:2px 4px 0;font:italic 800 18px/1.15 var(--f-head);color:var(--indigo)}
+.who:empty{display:none}
+.cov{display:block;position:relative;aspect-ratio:16/9;background:#f4ecdf;border-radius:2px;overflow:hidden}
+.cov img{display:block;width:100%;height:100%;object-fit:cover}
+.cov.off img{display:none}
+.cov.off::after{content:"Tap to look";position:absolute;inset:0;display:grid;place-items:center;font:700 11px/1 var(--f-type);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.dl{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 10px;border-radius:10px;background:#eadfd4;color:var(--walnut);text-decoration:none;font:700 13px/1.2 var(--f-type);letter-spacing:.06em;text-transform:uppercase;box-shadow:0 3px 0 #d2c1b1}
+.dl:active{transform:translateY(2px);box-shadow:0 1px 0 #d2c1b1}
+.dl svg{flex:none;width:18px;height:18px}
+/* uploads */
+.ups{display:grid;gap:18px}
+.ups>div{display:flex;flex-direction:column;justify-content:flex-end}
+.lab{margin:0 0 10px;font:italic 800 clamp(26px,6.5vw,32px)/1.1 var(--f-head);color:var(--rust)}
+.lab.cc{color:var(--forest)}
+.hl{color:inherit;font-weight:700;text-decoration:none;background:linear-gradient(transparent 45%,rgba(242,183,57,0.75) 45%,rgba(242,183,57,0.75) 92%,transparent 92%);padding:0 2px;white-space:nowrap}
+.cta{display:flex;align-items:center;gap:12px;background:var(--rust);color:#fff;text-decoration:none;border-radius:12px;padding:10px 14px 10px 12px;box-shadow:0 5px 0 #8a4a22,0 8px 18px rgba(59,61,60,.25);transition:transform .08s,box-shadow .08s}
+.cta.cc{background:var(--forest);box-shadow:0 5px 0 #223533,0 8px 18px rgba(59,61,60,.25)}
+.cta:active{transform:translateY(4px);box-shadow:0 1px 0 #8a4a22}
+.cta.cc:active{box-shadow:0 1px 0 #223533}
+.cta b{display:block;font:italic 800 19px/1.15 var(--f-head)}
+.cta small{display:block;font-size:13px;line-height:1.3;opacity:.92;margin-top:2px}
+.cta .up{flex:none;width:38px;height:38px;border-radius:50%;background:var(--marigold);display:grid;place-items:center}
+.cta .up svg{width:19px;height:19px}
+a:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (min-width:620px){.decks{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:700px){main{padding-top:36px;gap:30px}.tv .scr{padding:10px}.s1{margin-top:-46px;margin-right:-8px}
+ .steps.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.ups{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<main id="app"></main>
+<script src="links.js?v=20261207r"></script>
+<script>
+/* 2026-12-03 round 2 (his comments on frozen v37), round 3 (uploads and steps to the top, days in headlines), round 4 (comments on rounds 2 and 3), round 5 (two more Catalyst decks, names above each cover; his asks). Deck rows hold Drive file ids only, never names:
+   each cover image shows the talk title and presenter. One Catalyst deck stays off this public page (rights-reserved images). */
+const DECKS=[
+{g:'cat',pdf:'12cVVSjrBNQD79pm5nVagSkuBsAStLJrr',pptx:'1Sr2PvKq-sbnFzHz7hAOecjkBMF4aWmIW',p:['dad973afdd3f']},
+{g:'cat',pdf:'1EonDfgJGILOV3P68gMro8sPLNO4tK1sh',pptx:'1eNFK9ytc-yYYCCQHCijHrDJ-8GGNozEm',p:['92295ea4989a','71b298b47705']},
+{g:'cat',pdf:'1n-GuNHjuRzmam35VpdBor6EbrrOcnAdI',pptx:'1qbuqI_w-xHLAI4gxwIkJSuhE8zKcp4MA',p:['89eaf02b3297']},
+{g:'cat',pdf:'1ETlYBTlWjU1H3ZOZXDBoxVVe1Qsy9qSh',pptx:'1AzYjC4K7RMtkgwo7LNNEnFR4_XRed1IK',p:['ff65c46c8ceb']},
+{g:'cat',pdf:'1XwaszAxraXAzmdZAiI2oO1k668iBkZar',pptx:'1SZ7rl7h_1KVuzwy1YiC0cIAU7FXDBWbl',p:['f5a837dfc791']},
+{g:'cat',pdf:'127-usMuz3h-5H4D2-q_Iax7j08t1_WpM',pptx:'13XPhr1BmgEfMzykof-j8qHjLGFm1kjXs',p:['94208f59a1f1']},
+{g:'cat',pdf:'1S8fF5fEWHU62I6PX2zHGQPYkib9tPl8A',pptx:'1leVi_SEXZyNVi6EM-UW6Mwy1FWf_dv2_',p:['dad973afdd3f']},
+{g:'cat',pdf:'1utZr1K5XX_f5NsgyhaxIpIMOFGAntXXZ',pptx:'1wknDEox8NtYiXiTkHQ9gO5n0--U7EKxX',p:['34717bc4d5fd']},
+{g:'cc',pdf:'1-pBS-GC7szfTL41jMGfPoh0qehag_kvr',pptx:'1L57kphrtV3PCwYqXa4EZIwr4Ma6U9Vpb',p:['ace1367b4856']},
+{g:'cc',pdf:'1r2eiy8ke_p4Joxef1RlLsp3TCOP9U3i3',pptx:'1tlnJ46dQhxx7DOIHBVzq2aELGPHI4kN2',p:['c4f64cf2ff15']},
+{g:'cc',pdf:'1R_is5pVcamC0KOU1DndhbV_wTqV0ybVF',pptx:'10MRHBZX9noXyf55w6T1KsNLvtk2QdB7F',p:['aa67e21db2dc']},
+{g:'cc',pdf:'1f04CslugdIamnb790NI9p11NXpdFYVhL',pptx:'18SDc2ipDcTIZrYUIAVzGadMYqIGX9x3M',p:['075d8f34f8ba']},
+{g:'cc',pdf:'1ZwcMAJsYHVQtCQHearRApl6V_tPlhQq-',pptx:'1atDxJTw0iSjTg6xrnwFg9HwBcWOP_NFh',p:['51f0ff95d2bd']},
+{g:'cc',pdf:'1zn1dncpFYrmQ_XhNusdsyFceqLNNoR7Z',pptx:'1S9-XzPwkT8CAAHGtCCXYIxDGRafO9nMs',p:['2c77e195e293']},
+{g:'cc',pdf:'1ZMd6f3hU-NX0Pj3oiFPXGbBFPvbLQIOM',pptx:'18FtUAY4aXDs7cV5aTcuDRyqdHJIhfFXn',p:['70e4624eaeb3']},
+{g:'cc',pdf:'1JAhaItW3HIG8qec6q6bAYqQbFKjDYrw6',pptx:'1NWIRfDXxh2uHV_JlLHuxsGWOkl4J9We3',p:['7b8d33803337']},
+{g:'cc',pdf:'1VAac63KR5KpxsE1XiMNKnKtXU5CnUKPA',pptx:'1XkQPx-8OslIPpUPjYWJKQLZLAJjrm4ZO',p:['e0a036a87831']},
+{g:'cc',pdf:'11cPCND_-5EUFf71XG3BahhlsUmHyAZTu',pptx:'1zarcm28OxCIoFWOF_-rauXdgkMCk9ktM',p:['34717bc4d5fd']},
+{g:'cc',pdf:'1H2-RJCoUCiGo01R6wzt1WgP5Ft3aQmIy',pptx:'12xEYJjx75avr5TJG_QkTtsiNhcZTDsn-',p:['5cc167352fc6']},
+{g:'cc',pdf:'12_J1N_pbhSZ6H-FGru-yo_dgQ_faED6l',pptx:'1lqwUtSaE2JXkonYaxUSGTkAR-GfqrI5T',p:['38e8ac1972c2']},
+{g:'cc',pdf:'1Uww4Ol_Bpz185sJVgtoRp2RHxxnYH5Nc',pptx:'1ZJfudQf69TG-Fm1UBBTomAKfrmco7qee',p:['c503ef93233f']}];
+const L={};(window.BOARD_LINKS||[]).forEach(e=>{if(e.on!==false)L[e.id]=e});
+const THUMB=window.PRES_THUMB||(id=>'https://drive.google.com/thumbnail?id='+id+'&sz=w640');
+const UP='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 17V5M6.5 10.5L12 5l5.5 5.5M5 20h14" fill="none" stroke="#3B3D3C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const DN='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v12M6.5 10.5L12 16l5.5-5.5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const G={cat:'Catalyst',cc:'Community Commons'};
+const card=(d,i)=>`<li class="deck"><p class="who" data-p="${d.p.join(' ')}"></p><a class="cov" href="https://drive.google.com/file/d/${d.pdf}/view" target="_blank" rel="noopener" aria-label="Look through ${G[d.g]} deck ${i+1} (opens Google Drive)"><img src="${THUMB(d.pdf)}" alt="" loading="lazy" width="640" height="360"></a><a class="dl" href="https://drive.google.com/uc?export=download&amp;id=${d.pptx}" aria-label="Download ${G[d.g]} deck ${i+1} (PowerPoint)">${DN}<span>Download</span></a></li>`;
+const list=g=>DECKS.filter(d=>d.g===g).map(card).join('');
+const up=(id,cls,lab)=>{const e=L[id];return e&&e.url?`<div><p class="lab ${cls}">${lab}</p><a class="cta ${cls}" href="${e.url}" target="_blank" rel="noopener"><span class="up">${UP}</span><span><b>Upload your content</b><small>Put your name in the file name.</small></span></a></div>`:''};
+document.getElementById('app').innerHTML=`
+<a class="back" href="./">&larr; Bulletin Board</a>
+<header><p class="kick">Camp Counselor Presentations &middot; Dec 4&ndash;6</p><h1>Your presentations, at the ready</h1><p class="lede">Want a few slides ready in case the moment comes to present? Upload them to the Google Drive links below.</p></header>
+<div class="steps three">
+ <section class="step" aria-labelledby="h1s"><span class="num" aria-hidden="true">1</span><div><h2 id="h1s">Find your deck</h2><p>AI made it from what you submitted. Tap one below to look through it.</p></div></section>
+ <section class="step" aria-labelledby="h2s"><span class="num" aria-hidden="true">2</span><div><h2 id="h2s">Want to change it?</h2><p>Download it and work with your AI to make your own slides. Or skip this step.</p></div></section>
+ <section class="step" aria-labelledby="h3s"><span class="num" aria-hidden="true">3</span><div><h2 id="h3s">Upload it here</h2><p>Your changed deck, a new one, or just notes. AI will make it look great and put it on the Cosmic University TV board.</p></div></section>
+</div>
+<div class="ups">${up('pres_up_catalyst','','Catalyst Talks &middot; Saturday')}${up('pres_up_commons','cc','Community Commons Talks &middot; Sunday')}</div>
+<p class="sticky s2"><b>We won&rsquo;t get to every talk</b>But there will be moments all weekend to jump up and pitch your project.</p>
+<div>
+ <figure class="tv"><span class="scr"><img src="assets/img/cosmic-wall.webp?v=20261203r" width="1280" height="720" alt="The camp TV showing the Cosmic University wall: a grid of talk cover slides, Catalyst and Community Commons mixed."></span><span class="neck" aria-hidden="true"></span><span class="foot" aria-hidden="true"></span></figure>
+ <p class="sticky s1"><b>Your deck is already on the TV</b>AI made you a starter deck. <a class="hl" href="#decks">See it below &darr;</a><br>Use it as is, change it and make it your own, or upload something entirely new. No pressure.</p>
+</div>
+<section class="grp" id="decks" aria-labelledby="g-cat"><div class="gh"><h3 id="g-cat">Catalyst Talks &middot; Saturday</h3><p id="chosen">Talks chosen to present.</p></div><ul class="decks">${list('cat')}</ul></section>
+<section class="grp" aria-labelledby="g-cc"><div class="gh"><h3 id="g-cc">Community Commons Talks &middot; Sunday</h3><p>Open to anyone. Take two to three minutes to share a project, something you&rsquo;re building, or something you care about, and invite people to join you for a 30-minute session. Everyone picks the sessions they want, and we&rsquo;ll join up ones that share a theme.</p></div><ul class="decks">${list('cc')}</ul></section>`;
+/* Presenter names: each deck's p = Scrapbook feed ids; names come from the feed at load (no names in this file). */
+const FEED='https://script.google.com/macros/s/AKfycby9JN-ERp1ZS0xgnyKbBIvnxov3y5NLMwzlQ-SAO8vD6ErcS8WapkPW_MYM_0esI5gs/exec';
+/* 2026-12-07 #147: the feed now wants the camp passcode; use the one the Scrapbook saved on this device. Without it, names stay blank and the decks still work. */
+const KCODE=(()=>{try{return localStorage.getItem('camp-code')||''}catch(e){return ''}})();
+(window.PRES_FEED?Promise.resolve(window.PRES_FEED):fetch(KCODE?FEED+'?k='+encodeURIComponent(KCODE):FEED).then(r=>r.json())).then(d=>{
+ const m={};(d.campers||[]).forEach(c=>{if(c&&c.id&&c.display)m[c.id]=String(c.display)});
+ const nm=ids=>ids.map(id=>m[id]).filter(Boolean).join(' & ');
+ document.querySelectorAll('.who').forEach(e=>{e.textContent=nm(e.dataset.p.split(' '))});
+ const n=[...new Set(DECKS.filter(x=>x.g==='cat').map(x=>nm(x.p)).filter(Boolean))];
+ if(n.length)document.getElementById('chosen').textContent='Chosen to present: '+n.join(', ');
+}).catch(()=>{});
+document.querySelectorAll('.cov img').forEach(im=>im.addEventListener('error',()=>im.parentElement.classList.add('off'),{once:true}));
+</script>
+</body></html>
